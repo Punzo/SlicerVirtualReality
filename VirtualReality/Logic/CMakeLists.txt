@@ -35,6 +35,7 @@ SlicerMacroBuildModuleLogic(
 if(SlicerVirtualReality_HAS_OPENXR_SUPPORT)
   set(openxr_action_files
     vtk_openxr_actions.json
+    vtk_openxr_binding_ext_hand_interaction.json
     vtk_openxr_binding_hp_mixed_reality.json
     vtk_openxr_binding_htc_vive_controller.json
     vtk_openxr_binding_khr_simple_controller.json
